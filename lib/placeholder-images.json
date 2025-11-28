@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "transport_facility",
+      "description": "A truck on a rural road, representing transport facilities.",
+      "imageUrl": "https://images.unsplash.com/photo-1591768793355-74d04bb6608f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0cmFuc3BvcnQlMjB0cnVja3xlbnwwfHx8fDE3NjM4MzYxMDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "transport truck"
+    },
+    {
+      "id": "optimal_routes",
+      "description": "A map showing an optimized route through a landscape.",
+      "imageUrl": "https://images.unsplash.com/photo-1606827728563-d08486ce78c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyb2FkJTIwbWFwfGVufDB8fHx8MTc2MzgyODYxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "road map"
+    },
+    {
+      "id": "cold_storage",
+      "description": "A modern cold storage warehouse building.",
+      "imageUrl": "https://images.unsplash.com/photo-1669003750652-2027bd69e7a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3YXJlaG91c2UlMjBidWlsZGluZ3xlbnwwfHx8fDE3NjM4MzYxMDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "warehouse building"
+    },
+    {
+      "id": "user_avatar",
+      "description": "Avatar for a user.",
+      "imageUrl": "https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjM3MTEyNTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "produce_placeholder",
+      "description": "A placeholder image for produce.",
+      "imageUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2ZWdldGFibGVzJTIwbWFya2V0fGVufDB8fHx8MTc2MzgzODk1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vegetables market"
+    }
+  ]
+}
